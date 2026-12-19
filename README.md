@@ -22,7 +22,7 @@
 بصمة الملف بعد التجميع (SHA-256):
 
 ```
-fae1a4bc5840aa247fa8ca35f28f443197eb6cda23fa5f49214a95f85fdb0c1f
+e40971cd5280e2c85faa4221a39c1090f8668ffe31b4dab0605c50beab49fb00
 ```
 
 ## التفعيل
